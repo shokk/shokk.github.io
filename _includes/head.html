@@ -1,0 +1,31 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- title + description are emitted by jekyll-seo-tag below -->
+
+
+<!-- Theme bootstrap must run before first paint (kept in sync with
+     assets/js/theme-bootstrap.js — inlined here since Liquid's
+     include_relative can't cross into assets/ from _includes/). -->
+<script>
+(function () {
+  try {
+    var stored = localStorage.getItem('inkline-theme') || 'system';
+    var resolved = stored;
+    if (stored === 'system') {
+      resolved = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+    }
+    document.documentElement.setAttribute('data-theme', resolved);
+    document.documentElement.setAttribute('data-theme-pref', stored);
+  } catch (e) {
+    document.documentElement.setAttribute('data-theme', 'dark');
+  }
+})();
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Spline+Sans+Mono:ital,wght@0,300..700;1,300..700&family=Caveat:wght@400..700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="{{ '/assets/css/inkline.css' | relative_url }}">
+{% feed_meta %}
+{% seo %}

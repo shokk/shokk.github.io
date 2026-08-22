@@ -1,0 +1,23 @@
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="{{ '/' | relative_url }}">
+      <svg class="brand-mark" width="20" height="9" viewBox="0 0 240 110" fill="none" aria-hidden="true">
+        <path d="M50 55 C50 18 92 18 120 55 C148 92 190 92 190 55 C190 18 148 18 120 55 C92 92 50 92 50 55 Z"
+              stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+      <span class="brand-name">{{ site.title }}</span>
+    </a>
+
+    <nav class="site-nav">
+      <a href="{{ '/' | relative_url }}">Writing</a>
+      <a href="{{ '/about/' | relative_url }}">About</a>
+      <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+
+      <div class="theme-toggle" role="group" aria-label="Theme">
+        <button type="button" data-theme="light" aria-pressed="false">Light</button>
+        <button type="button" data-theme="dark" aria-pressed="false">Dark</button>
+        <button type="button" data-theme="system" aria-pressed="false">Auto</button>
+      </div>
+    </nav>
+  </div>
+</header>

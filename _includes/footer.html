@@ -1,0 +1,12 @@
+<footer class="site-footer">
+  <div class="wrap">
+    <span>&copy; {{ 'now' | date: "%Y" }} {{ site.author.name }}</span>
+    <span>
+      <a href="https://reddit.com/u/{{ site.author.reddit }}">/u/{{ site.author.reddit }}</a>
+      &middot;
+      <a href="https://threads.net/@{{ site.author.threads }}">@{{ site.author.threads }}</a>
+    </span>
+  </div>
+</footer>
+
+<script src="{{ '/assets/js/theme.js' | relative_url }}" defer></script>
