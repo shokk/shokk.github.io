@@ -18,8 +18,6 @@ bundle install
 bundle exec jekyll serve
 ```
 
-Visit http://127.0.0.1:4000.
-
 ## Structure
 
 - `assets/css/inkline.css` — the theme: ink/paper tokens, type, layout, components
