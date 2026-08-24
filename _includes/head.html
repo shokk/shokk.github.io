@@ -9,7 +9,7 @@
 <script>
 (function () {
   try {
-    var stored = localStorage.getItem('inkline-theme') || 'system';
+    var stored = localStorage.getItem('inkyline-theme') || 'system';
     var resolved = stored;
     if (stored === 'system') {
       resolved = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
@@ -26,6 +26,6 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Spline+Sans+Mono:ital,wght@0,300..700;1,300..700&family=Caveat:wght@400..700&display=swap" rel="stylesheet">
 
-<link rel="stylesheet" href="{{ '/assets/css/inkline.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/inkyline.css' | relative_url }}">
 {% feed_meta %}
 {% seo %}

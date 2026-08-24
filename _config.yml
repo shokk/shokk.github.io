@@ -10,7 +10,7 @@ author:
   threads: shokk
   github: shokk
 
-theme_name: inkline
+theme_name: inkyline
 
 markdown: kramdown
 kramdown:

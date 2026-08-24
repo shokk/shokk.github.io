@@ -2,7 +2,7 @@
 
 Ernie Oporto's blog — AI, information security, and tech policy.
 
-Built with Jekyll on the **INKLINE** theme: a blog port of the myPKA Cockpit's GL-003 v5
+Built with Jekyll on the **INKYLINE** theme: a blog port of the myPKA Cockpit's GL-003 v5
 design system (Team Knowledge/Guidelines/GL-003-design-system.md). Same two rooms (ink/dark,
 paper/light), same one accent (the marker), same four-font system, ported to plain CSS since
 this is a static site with no JS build step.
@@ -20,7 +20,7 @@ bundle exec jekyll serve
 
 ## Structure
 
-- `assets/css/inkline.css` — the theme: ink/paper tokens, type, layout, components
+- `assets/css/inkyline.css` — the theme: ink/paper tokens, type, layout, components
 - `assets/js/theme.js` — Light/Dark/Auto toggle, persisted to localStorage
 - `_includes/head.html` — pre-paint theme bootstrap (flash-free room switch) + fonts + SEO
 - `_layouts/` — `default` (shell), `home` (post list), `post` (article)

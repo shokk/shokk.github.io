@@ -1,5 +1,5 @@
 // Theme toggle — Light / Dark / System, matching the Cockpit's three-way
-// switch. Persists preference to localStorage under 'inkline-theme'.
+// switch. Persists preference to localStorage under 'inkyline-theme'.
 (function () {
   function apply(pref) {
     var resolved = pref;
@@ -8,14 +8,14 @@
     }
     document.documentElement.setAttribute('data-theme', resolved);
     document.documentElement.setAttribute('data-theme-pref', pref);
-    localStorage.setItem('inkline-theme', pref);
+    localStorage.setItem('inkyline-theme', pref);
     document.querySelectorAll('.theme-toggle button').forEach(function (btn) {
       btn.setAttribute('aria-pressed', String(btn.dataset.theme === pref));
     });
   }
 
   document.addEventListener('DOMContentLoaded', function () {
-    var stored = localStorage.getItem('inkline-theme') || 'system';
+    var stored = localStorage.getItem('inkyline-theme') || 'system';
     document.querySelectorAll('.theme-toggle button').forEach(function (btn) {
       btn.setAttribute('aria-pressed', String(btn.dataset.theme === stored));
       btn.addEventListener('click', function () {
@@ -24,7 +24,7 @@
     });
 
     window.matchMedia('(prefers-color-scheme: light)').addEventListener('change', function () {
-      if ((localStorage.getItem('inkline-theme') || 'system') === 'system') {
+      if ((localStorage.getItem('inkyline-theme') || 'system') === 'system') {
         apply('system');
       }
     });
